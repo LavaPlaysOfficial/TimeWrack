@@ -1,10 +1,11 @@
 using UnityEngine;
-using UnityEngine.InputSystem; // Required for the new Input System
+using UnityEngine.InputSystem; 
 
 public class cameraFollow : MonoBehaviour
 {
     //---------------------//
     public Transform target;
+    [Header ("Camera Settings")]
     public Vector3 offset = new Vector3(1, 1, -5);
     public float lookSensitivity = 1f;
     public float pitchMin = -20f;
@@ -38,4 +39,16 @@ public class cameraFollow : MonoBehaviour
         transform.position = desiredPosition;
     }
     //---------------------/
+    void Update()
+    {
+        if (Keyboard.current.leftAltKey.isPressed)
+        {
+            Camera.main.fieldOfView = 35;
+        }
+
+        if(Keyboard.current.leftAltKey.wasReleasedThisFrame)
+        {
+            Camera.main.fieldOfView = 60;
+        }
+    }
 }

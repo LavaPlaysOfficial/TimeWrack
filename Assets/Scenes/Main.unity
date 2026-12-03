@@ -225,7 +225,7 @@ Transform:
   m_GameObject: {fileID: 110873270}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.2, y: -0, z: -7.9649}
+  m_LocalPosition: {x: 0.2, y: -1.1, z: -7.9649}
   m_LocalScale: {x: 56.466534, y: 0.1344, z: 61.162045}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -277,7 +277,7 @@ Camera:
   m_ShutterSpeed: 0.005
   m_Aperture: 16
   m_FocusDistance: 10
-  m_FocalLength: 50
+  m_FocalLength: 20.78461
   m_BladeCount: 5
   m_Curvature: {x: 2, y: 11}
   m_BarrelClipping: 0.25
@@ -292,7 +292,7 @@ Camera:
     height: 1
   near clip plane: 0.3
   far clip plane: 1000
-  field of view: 60
+  field of view: 60.000004
   orthographic: 0
   orthographic size: 5
   m_Depth: -1
@@ -384,7 +384,7 @@ MonoBehaviour:
   target: {fileID: 1551005305}
   offset: {x: 1, y: 2, z: -5}
   lookSensitivity: 1
-  pitchMin: -30
+  pitchMin: -20
   pitchMax: 60
 --- !u!1 &410087039
 GameObject:
@@ -663,7 +663,7 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1551005301}
-  m_Mesh: {fileID: 2203174296045351655, guid: f1e8e1bfafe7fa241ba6b4181f3eba85, type: 3}
+  m_Mesh: {fileID: 10208, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!4 &1551005305
 Transform:
   m_ObjectHideFlags: 0
@@ -673,7 +673,7 @@ Transform:
   m_GameObject: {fileID: 1551005301}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -3.48993, y: 1.45, z: -9.98007}
+  m_LocalPosition: {x: -3.48993, y: 0, z: -9.98007}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -691,10 +691,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf738233bde9bc2489b8b8a9d891b093, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Player
-  sprintPower: 1.5
+  sprintPower: 2.1
   moveSpeed: 5
   jumpForce: 5
   gravity: -20
+  crouchSpeed: 0.5
+  moveForwardKey: 37
+  moveBackwardKey: 33
+  moveLeftKey: 15
+  moveRightKey: 18
+  jumpKey: 1
+  sprintKey: 51
+  crouchKey: 55
+  dashKey: 31
 --- !u!143 &1551005307
 CharacterController:
   m_ObjectHideFlags: 0
